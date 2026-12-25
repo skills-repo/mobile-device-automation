@@ -1,0 +1,27 @@
+{
+  "task_id": "smoke-login-001",
+  "target": {
+    "platform": "android",
+    "kind": "emulator",
+    "runtime_kind": "phone",
+    "host": "local"
+  },
+  "tool_route": "device-layer",
+  "execution": {
+    "sync_only": true,
+    "one_command_at_a_time": true,
+    "settle_policy": "settle_or_wait_stable",
+    "max_steps": 12,
+    "max_retries_per_error": 2
+  },
+  "authorization": {
+    "owner_confirmed": true,
+    "stop_boundary": "确认支付前停止",
+    "credentials_in_chat": false,
+    "anti_detection": false
+  },
+  "evidence": {
+    "screenshots": true,
+    "readonly_assertions": true
+  }
+}

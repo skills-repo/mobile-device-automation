@@ -1,0 +1,24 @@
+{
+  "task_id": "smoke-login-001",
+  "category": "ui_flow",
+  "exit_code": 0,
+  "device": {
+    "platform": "android",
+    "kind": "emulator",
+    "device_id": "emu-5554"
+  },
+  "timestamps": {
+    "started_at": "2026-12-25T10:00:00Z",
+    "finished_at": "2026-12-25T10:02:00Z"
+  },
+  "artifacts": [
+    {"type": "screenshot", "path": "evidence/01-start.png", "stage": "start"},
+    {"type": "assertion", "path": "evidence/assertions.json", "passed": true},
+    {"type": "screenshot", "path": "evidence/02-end.png", "stage": "end"}
+  ],
+  "authorization": {
+    "owner_confirmed": true,
+    "scope": "own-test-device",
+    "redacted": true
+  }
+}
